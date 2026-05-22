@@ -1,0 +1,116 @@
+.encabezado{
+    display: flex;
+    align-items: center;
+    color: beige;
+}
+
+.escudo {
+    width: 40px;
+    margin-left: 10px;
+}
+.redes{
+    width: 35px;
+    height: 35px;
+    margin: 5px;
+    background-color: white;
+    border-radius: 27%;
+}
+
+.Todo_encabezado{
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(Imag/de_la_B.jpg);
+
+}
+
+
+nav a{
+    color: beige;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+h2{
+    color: azure;
+}
+
+body{
+    background-color: rgb(0, 24, 72);
+    color: beige;
+}
+
+.Tx_principal{
+    width: 80%; 
+    font-size: 30px;
+    margin: auto;
+    text-align: justify;
+    
+}
+.Foto_tx_pr{
+    float: right;
+    width: 30%;
+    margin-left: 30px;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.pie_padre{
+    background-color:rgba(0, 0, 0, 0.433);
+    padding: 50px;
+}
+.pie_padre h1{
+    color: goldenrod;
+    font-size: 60px;
+}
+.hijos_pie{
+    display: flex;
+    gap: 70px;
+}
+
+.hijos1_pie{
+    display: flex;
+    flex-direction: column;
+}
+
+.hijos1_pie h3{
+    margin-bottom: 15px;
+    color: goldenrod;
+}
+.hijos1_pie a{
+    color: white;
+    margin-bottom: 10px;
+}
+
+.pie_padre p{
+    margin-top: 40px;
+    border-top: 1px solid gray;
+}
+.Proximo_partido{
+    float:right;
+    margin-top: -70px;
+}
+.div_copas{
+    display: flex;
+    align-items : center;
+    gap : 20px ;
+}
+.texto3{
+    font-size: 20px;
+}
+.T_encabezado{
+    background-color: rgb(138, 105, 21);
+}
+.mi_tabla{
+    background-color: blueviolet;
+}
+.tabla_encabezado th{
+    background-color: goldenrod;
+}
+.empate td{
+    background-color: yellow;
+}
+.victoria td{
+    background-color: green;
+}
+.numeros th{
+    background-color: goldenrod;
+}
